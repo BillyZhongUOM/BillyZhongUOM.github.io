@@ -1,0 +1,55 @@
+[
+  {
+    "id": "vte-bleeding",
+    "title": "Venous thromboembolism, major bleeding and potentially avoidable harm",
+    "funder": "NIHR Oxford Biomedical Research Centre",
+    "years": "2024 to 2026",
+    "html": "<p>I use linked hospital and mortality records to study venous thromboembolism and major bleeding around hospital care, including complications after surgery. The work examines event definitions, timing and variation in risk, to inform research on thrombosis prevention and avoidable bleeding harm. I contributed the national pulmonary embolism trend analyses behind an Applied Health Research Unit dashboard.</p>",
+    "links": [
+      { "label": "Interactive dashboards", "url": "https://www.ndph.ox.ac.uk/research/research-groups/applied-health-research-unit-ahru/interactive-dashboards" },
+      { "label": "Pulmonary embolism trends paper", "url": "https://doi.org/10.1016/j.lanepe.2025.101433" }
+    ]
+  },
+  {
+    "id": "diabetes-phenotyping",
+    "title": "Diabetes phenotyping to support clinical trials",
+    "funder": "BHF Data Science Centre",
+    "years": "2024 to 2026",
+    "html": "<p>I contributed to the Diabetes Data Science Catalyst algorithm for identifying diabetes, diabetes type and diagnosis date in electronic health records. Within project CCU070, I evaluate algorithms that use linked primary care, registry, hospital and prescribing data to identify people with diabetes and ascertain cardiovascular events. This work informs participant identification and outcome follow-up for direct-to-participant trials such as ASCEND PLUS.</p>",
+    "links": [
+      { "label": "Diabetes phenotyping algorithm", "url": "https://bhfdsc-hds-phenotypes-diabetes.share.connect.posit.cloud/" },
+      { "label": "CCU070 project", "url": "https://bhfdatasciencecentre.org/projects/ccu070/" }
+    ]
+  },
+  {
+    "id": "resistant-bloodstream-infections",
+    "title": "Antibiotic-resistant bloodstream infections",
+    "funder": "UK Health Security Agency",
+    "years": "2025",
+    "html": "<p>I analyse linked OpenSAFELY records covering over 24 million people in England. The study investigates clinical and socioeconomic risk factors for bloodstream infections coded as antibiotic resistant, and how these changed before, during and after the COVID-19 pandemic.</p>",
+    "links": [
+      { "label": "OpenSAFELY platform", "url": "https://www.opensafely.org/" }
+    ]
+  },
+  {
+    "id": "sepsis-inequalities",
+    "title": "Sepsis and health inequalities",
+    "funder": "UK Health Security Agency",
+    "years": "2023",
+    "html": "<p>I analysed a source population of 22 million people in OpenSAFELY using linked primary care and hospital records. Matched case-control and cohort analyses examined deprivation, comorbidity and other risk factors for non-COVID sepsis and 30-day mortality.</p>",
+    "links": [
+      { "label": "Study paper", "url": "https://doi.org/10.1016/j.eclinm.2023.102321" }
+    ]
+  },
+  {
+    "id": "antibiotic-risk-prediction",
+    "title": "Risk prediction for antibiotic prescribing",
+    "funder": "NIHR",
+    "years": "2020 to 2025",
+    "html": "<p>I developed and validated risk prediction models using linked health records to estimate complications and adverse events after antibiotic treatment. These models were contributed to the knowledge support system being evaluated in a cluster randomised trial of individualised antibiotic prescribing support (NIHR130581).</p>",
+    "links": [
+      { "label": "Risk model paper", "url": "https://doi.org/10.1186/s12916-024-03480-2" },
+      { "label": "Trial record", "url": "https://www.isrctn.com/ISRCTN16230629" }
+    ]
+  }
+]

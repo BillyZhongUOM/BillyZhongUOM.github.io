@@ -1,0 +1,84 @@
+{
+  "positions": [
+    {
+      "when": "2024 to present",
+      "title": "Health Data Epidemiologist",
+      "where": "Nuffield Department of Population Health, University of Oxford",
+      "html": "Applied Health Research Unit. I use large-scale, linked health records to study venous thromboembolism, bleeding and other acute events, and to inform public health policy and clinical care. Collaborative projects span cardiovascular disease, infectious diseases and oncology, in partnership with Oxford University Hospitals, the University of Manchester and the UK Health Security Agency."
+    },
+    {
+      "when": "2024 to present",
+      "title": "Honorary Research Fellow",
+      "where": "University of Manchester",
+      "html": "Applying a learning health system framework to develop decision-support tools that optimise antibiotic prescribing practices across England."
+    }
+  ],
+  "education": [
+    {
+      "when": "2021 to 2023",
+      "title": "PhD in Health Informatics",
+      "where": "The University of Manchester, UK"
+    },
+    {
+      "when": "2019 to 2020",
+      "title": "MSc in Health Data Science, Distinction",
+      "where": "The University of Manchester, UK"
+    },
+    {
+      "when": "2013 to 2018",
+      "title": "BSc in Medical Laboratory Technology",
+      "where": "Peking University, China"
+    }
+  ],
+  "editorial": [
+    {
+      "when": "2026 to present",
+      "title": "Editorial Board Member",
+      "where_html": "<a href=\"https://link.springer.com/journal/12916/editorial-board\"><i>BMC Medicine</i></a>, Springer Nature"
+    }
+  ],
+  "teaching": [
+    {
+      "when": "2026",
+      "title": "MSc Dissertation Co-supervisor",
+      "where_html": "<a href=\"https://www.ndph.ox.ac.uk/study-with-us/MSc-GHSE\">MSc Global Health Science and Epidemiology</a>, University of Oxford"
+    },
+    {
+      "when": "2026",
+      "title": "Internal Assessor, DPhil Transfer of Status",
+      "where_html": "First-year assessment for the <a href=\"https://www.ndph.ox.ac.uk/study-with-us/dphil-population-health/dphil/dphil-structure\">DPhil in Population Health</a>, University of Oxford"
+    },
+    {
+      "when": "2023 to 2024",
+      "title": "PhD Supervisor in Health Informatics",
+      "where_html": ""
+    }
+  ],
+  "talks": [
+    {
+      "when": "July 2025",
+      "title": "Session Chair and Speaker",
+      "where_html": "<a href=\"https://www.sbs.ox.ac.uk/sites/default/files/2025-06/ICSS-2025-Programme-book_0.pdf\">INFORMS Conference on Service Science</a>, Oxford"
+    },
+    {
+      "when": "November 2024",
+      "title": "Speaker",
+      "where_html": "<a href=\"https://www.bennett.ox.ac.uk/blog/2024/12/catch-up-on-our-community-symposium/\">OpenSAFELY Community Symposium</a>, London"
+    },
+    {
+      "when": "November 2024",
+      "title": "Speaker",
+      "where_html": "IACR Scientific Conference and Chinese Cancer Registry Annual Conference, Beijing"
+    },
+    {
+      "when": "November 2023",
+      "title": "Speaker",
+      "where_html": "NDPH Infectious Disease Seminar Series, Oxford"
+    },
+    {
+      "when": "June 2023",
+      "title": "Speaker",
+      "where_html": "<a href=\"https://n8cir.org.uk/training-and-events/event-resources/digital-health-community-day/\">N8 CIR Digital Health Community Day</a>, Leeds"
+    }
+  ]
+}

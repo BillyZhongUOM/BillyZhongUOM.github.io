@@ -1,0 +1,648 @@
+[
+  {
+    "doi": "10.1136/jech-2025-225179",
+    "type": "article",
+    "title": "Temporal trends in alcohol-related liver disease mortality and prior inpatient care in England before, during and after the COVID-19 pandemic (2004-2024): a population-based observational study",
+    "authors": [
+      "Emre Oguzman",
+      "Eva J A Morris",
+      "Matthew Quinn",
+      "Ian Rowe",
+      "Sasha Shepperd",
+      "James Webster",
+      "Xiaomin Zhong",
+      "Raph Goldacre"
+    ],
+    "journal": "Journal of Epidemiology and Community Health",
+    "year": 2026,
+    "volume": "80",
+    "issue": "11",
+    "pages": "927-934",
+    "online": "2026-08-12",
+    "pmid": "42586774",
+    "pmcid": "PMC13691703",
+    "selected": false,
+    "links": [
+      {
+        "label": "Interactive dashboard",
+        "url": "https://www.ndph.ox.ac.uk/research/research-groups/applied-health-research-unit-ahru/interactive-dashboards"
+      }
+    ],
+    "checked": {
+      "sources": [
+        "Crossref",
+        "Europe PMC"
+      ],
+      "date": "2026-11-12",
+      "warnings": []
+    }
+  },
+  {
+    "doi": "10.2139/ssrn.7131921",
+    "type": "preprint",
+    "title": "Colorectal Cancer Incidence and Mortality in Hospital-Managed Inflammatory Bowel Disease: A Nationwide Cohort Study in England, 2006 to 2024",
+    "authors": [
+      "Xiaomin Zhong",
+      "Raphael Goldacre",
+      "Nicholas Burr",
+      "Eva Morris"
+    ],
+    "journal": "SSRN",
+    "year": 2026,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "online": "2026-07-21",
+    "pmid": null,
+    "pmcid": null,
+    "selected": false,
+    "links": [],
+    "checked": {
+      "sources": [
+        "Crossref"
+      ],
+      "date": "2026-11-12",
+      "warnings": []
+    }
+  },
+  {
+    "doi": "10.1016/j.lanepe.2026.101632",
+    "type": "article",
+    "title": "Trends in pneumothorax mortality in England (2004-2023): a population-based observational study",
+    "authors": [
+      "Xiaomin Zhong",
+      "Eva J A Morris",
+      "Raph Goldacre",
+      "Rob J Hallifax"
+    ],
+    "journal": "The Lancet Regional Health - Europe",
+    "year": 2026,
+    "volume": "64",
+    "issue": null,
+    "pages": "101632",
+    "online": "2026-03-04",
+    "pmid": "41816636",
+    "pmcid": "PMC12972727",
+    "selected": true,
+    "links": [],
+    "checked": {
+      "sources": [
+        "Crossref",
+        "Europe PMC"
+      ],
+      "date": "2026-11-12",
+      "warnings": []
+    }
+  },
+  {
+    "doi": "10.1016/j.lanepe.2025.101433",
+    "type": "article",
+    "title": "Temporal trends in hospital-recorded pulmonary embolism in England before, during and after the COVID-19 pandemic (2008-2024): a population-based observational study",
+    "authors": [
+      "Xiaomin Zhong",
+      "James Webster",
+      "Eva J A Morris",
+      "Emre Oguzman",
+      "Susan Shapiro",
+      "Sasha Shepperd",
+      "Raph Goldacre"
+    ],
+    "journal": "The Lancet Regional Health - Europe",
+    "year": 2025,
+    "volume": "58",
+    "issue": null,
+    "pages": "101433",
+    "online": "2025-09-02",
+    "pmid": "40980816",
+    "pmcid": "PMC12444491",
+    "selected": true,
+    "links": [
+      {
+        "label": "Interactive dashboard",
+        "url": "https://www.ndph.ox.ac.uk/research/research-groups/applied-health-research-unit-ahru/interactive-dashboards"
+      }
+    ],
+    "checked": {
+      "sources": [
+        "Crossref",
+        "Europe PMC"
+      ],
+      "date": "2026-11-12",
+      "warnings": []
+    }
+  },
+  {
+    "doi": "10.1177/01410768251328997",
+    "type": "article",
+    "title": "Antibiotics for common infections in primary care before, during and after the COVID-19 pandemic: cohort study of extent of prescribing based on risks of infection-related hospital admissions",
+    "authors": [
+      "Ali Fahmi",
+      "Ya-Ting Yang",
+      "Xiaomin Zhong",
+      "Alexander Pate",
+      "Anita Sharma",
+      "Simon Watts",
+      "Darren M Ashcroft",
+      "Ben Goldacre",
+      "Brian MacKenna",
+      "Jon Massey",
+      "Amir Mehrkar",
+      "Seb Bacon",
+      "Brian McMillan",
+      "Paul Dark",
+      "Kieran Hand",
+      "Victoria Palin",
+      "Tjeerd Pieter van Staa"
+    ],
+    "journal": "Journal of the Royal Society of Medicine",
+    "year": 2025,
+    "volume": "118",
+    "issue": "4",
+    "pages": "126-137",
+    "online": "2025-04-03",
+    "pmid": "40180323",
+    "pmcid": "PMC11969485",
+    "selected": false,
+    "links": [],
+    "checked": {
+      "sources": [
+        "Crossref",
+        "Europe PMC"
+      ],
+      "date": "2026-11-12",
+      "warnings": []
+    }
+  },
+  {
+    "doi": "10.1371/journal.pone.0311515",
+    "type": "article",
+    "title": "Evaluation of the impact of COVID-19 pandemic on hospital admission related to common infections: Risk prediction models to tackle antimicrobial resistance in primary care",
+    "authors": [
+      "Ali Fahmi",
+      "Victoria Palin",
+      "Xiaomin Zhong",
+      "Ya-Ting Yang",
+      "Simon Watts",
+      "Darren M Ashcroft",
+      "Ben Goldacre",
+      "Brian MacKenna",
+      "Louis Fisher",
+      "Jon Massey",
+      "Amir Mehrkar",
+      "Seb Bacon",
+      "the OpenSAFELY Collaborative",
+      "Kieran Hand",
+      "Tjeerd Pieter van Staa"
+    ],
+    "journal": "PLOS ONE",
+    "year": 2024,
+    "volume": "19",
+    "issue": "12",
+    "pages": "e0311515",
+    "online": "2024-12-31",
+    "pmid": "39739781",
+    "pmcid": "PMC11687718",
+    "selected": false,
+    "links": [],
+    "checked": {
+      "sources": [
+        "Crossref",
+        "Europe PMC"
+      ],
+      "date": "2026-11-12",
+      "warnings": []
+    }
+  },
+  {
+    "doi": "10.1186/s12916-024-03480-2",
+    "type": "article",
+    "title": "Risk of emergency hospital admission related to adverse events after antibiotic treatment in adults with a common infection: impact of COVID-19 and derivation and validation of risk prediction models",
+    "authors": [
+      "Xiaomin Zhong",
+      "Victoria Palin",
+      "Darren M Ashcroft",
+      "Ben Goldacre",
+      "Brian MacKenna",
+      "Amir Mehrkar",
+      "Sebastian C J Bacon",
+      "Jon Massey",
+      "Peter Inglesby",
+      "the OpenSAFELY Collaborative",
+      "Kieran Hand",
+      "Alexander Pate",
+      "Tjeerd Pieter van Staa"
+    ],
+    "journal": "BMC Medicine",
+    "year": 2024,
+    "volume": "22",
+    "issue": "1",
+    "pages": "277",
+    "online": "2024-07-02",
+    "pmid": "38956603",
+    "pmcid": "PMC11220965",
+    "selected": true,
+    "links": [],
+    "checked": {
+      "sources": [
+        "Crossref",
+        "Europe PMC"
+      ],
+      "date": "2026-11-12",
+      "warnings": []
+    }
+  },
+  {
+    "doi": "10.1016/j.lanepe.2024.100994",
+    "type": "article",
+    "title": "Trends in incidence of pneumothorax in England before, during and after the COVID-19 pandemic (2017-2023): a population-based observational study",
+    "authors": [
+      "Xiaomin Zhong",
+      "Raph Goldacre",
+      "Eva J A Morris",
+      "Rob J Hallifax"
+    ],
+    "journal": "The Lancet Regional Health - Europe",
+    "year": 2024,
+    "volume": "44",
+    "issue": null,
+    "pages": "100994",
+    "online": "2024-07-01",
+    "pmid": "39049868",
+    "pmcid": "PMC11267084",
+    "selected": true,
+    "links": [],
+    "checked": {
+      "sources": [
+        "Crossref",
+        "Europe PMC"
+      ],
+      "date": "2026-11-12",
+      "warnings": []
+    }
+  },
+  {
+    "doi": "10.3390/antibiotics13060566",
+    "type": "article",
+    "title": "Exploring Prior Antibiotic Exposure Characteristics for COVID-19 Hospital Admission Patients: OpenSAFELY",
+    "authors": [
+      "Ya-Ting Yang",
+      "David Wong",
+      "Xiaomin Zhong",
+      "Ali Fahmi",
+      "Darren M Ashcroft",
+      "Kieran Hand",
+      "Jon Massey",
+      "Brian Mackenna",
+      "Amir Mehrkar",
+      "Sebastian Bacon",
+      "Ben Goldacre",
+      "Victoria Palin",
+      "Tjeerd van Staa"
+    ],
+    "journal": "Antibiotics",
+    "year": 2024,
+    "volume": "13",
+    "issue": "6",
+    "pages": "566",
+    "online": "2024-06-18",
+    "pmid": "38927232",
+    "pmcid": null,
+    "selected": false,
+    "links": [],
+    "checked": {
+      "sources": [
+        "Crossref",
+        "Europe PMC"
+      ],
+      "date": "2026-11-12",
+      "warnings": []
+    }
+  },
+  {
+    "doi": "10.1007/s15010-024-02235-8",
+    "type": "article",
+    "title": "Sepsis and case fatality rates and associations with deprivation, ethnicity, and clinical characteristics: population-based case-control study with linked primary care and hospital data in England",
+    "authors": [
+      "Tjeerd Pieter van Staa",
+      "Alexander Pate",
+      "Glen P Martin",
+      "Anita Sharma",
+      "Paul Dark",
+      "Tim Felton",
+      "Xiaomin Zhong",
+      "Sian Bladon",
+      "Neil Cunningham",
+      "Ellie L Gilham",
+      "Colin S Brown",
+      "Mariyam Mirfenderesky",
+      "Victoria Palin",
+      "Diane Ashiru-Oredope"
+    ],
+    "journal": "Infection",
+    "year": 2024,
+    "volume": "52",
+    "issue": "4",
+    "pages": "1469-1479",
+    "online": "2024-04-16",
+    "pmid": "38627354",
+    "pmcid": "PMC11288984",
+    "selected": false,
+    "links": [],
+    "checked": {
+      "sources": [
+        "Crossref",
+        "Europe PMC"
+      ],
+      "date": "2026-11-12",
+      "warnings": []
+    }
+  },
+  {
+    "doi": "10.1186/s12939-024-02114-6",
+    "type": "article",
+    "title": "Rapid systematic review on risks and outcomes of sepsis: the influence of risk factors associated with health inequalities",
+    "authors": [
+      "Siân Bladon",
+      "Diane Ashiru-Oredope",
+      "Neil Cunningham",
+      "Alexander Pate",
+      "Glen P Martin",
+      "Xiaomin Zhong",
+      "Ellie L Gilham",
+      "Colin S Brown",
+      "Mariyam Mirfenderesky",
+      "Victoria Palin",
+      "Tjeerd P van Staa"
+    ],
+    "journal": "International Journal for Equity in Health",
+    "year": 2024,
+    "volume": "23",
+    "issue": "1",
+    "pages": "34",
+    "online": "2024-02-21",
+    "pmid": "38383380",
+    "pmcid": "PMC10882893",
+    "selected": false,
+    "links": [],
+    "checked": {
+      "sources": [
+        "Crossref",
+        "Europe PMC"
+      ],
+      "date": "2026-11-12",
+      "warnings": []
+    }
+  },
+  {
+    "doi": "10.1016/j.eclinm.2023.102321",
+    "type": "article",
+    "title": "Clinical and health inequality risk factors for non-COVID-related sepsis during the global COVID-19 pandemic: a national case-control and cohort study",
+    "authors": [
+      "Xiaomin Zhong",
+      "Diane Ashiru-Oredope",
+      "Alexander Pate",
+      "Glen P Martin",
+      "Anita Sharma",
+      "Paul Dark",
+      "Tim Felton",
+      "Claire Lake",
+      "Brian MacKenna",
+      "Amir Mehrkar",
+      "Sebastian C J Bacon",
+      "Jon Massey",
+      "Peter Inglesby",
+      "Ben Goldacre",
+      "the OpenSAFELY Collaborative",
+      "Kieran Hand",
+      "Sian Bladon",
+      "Neil Cunningham",
+      "Ellie Gilham",
+      "Colin S Brown",
+      "Mariyam Mirfenderesky",
+      "Victoria Palin",
+      "Tjeerd Pieter van Staa"
+    ],
+    "journal": "eClinicalMedicine",
+    "year": 2023,
+    "volume": "66",
+    "issue": null,
+    "pages": "102321",
+    "online": "2023-11-23",
+    "pmid": "38192590",
+    "pmcid": "PMC10772239",
+    "selected": true,
+    "links": [],
+    "checked": {
+      "sources": [
+        "Crossref",
+        "Europe PMC"
+      ],
+      "date": "2026-11-12",
+      "warnings": []
+    }
+  },
+  {
+    "doi": "10.1186/s13756-023-01280-6",
+    "type": "article",
+    "title": "The impact of the COVID-19 pandemic on the treatment of common infections in primary care and the change to antibiotic prescribing in England",
+    "authors": [
+      "Ya-Ting Yang",
+      "Xiaomin Zhong",
+      "Ali Fahmi",
+      "Simon Watts",
+      "Darren M Ashcroft",
+      "Jon Massey",
+      "Louis Fisher",
+      "Brian MacKenna",
+      "Amir Mehrkar",
+      "Sebastian C J Bacon",
+      "Ben Goldacre",
+      "Kieran Hand",
+      "Tjeerd van Staa",
+      "Victoria Palin"
+    ],
+    "journal": "Antimicrobial Resistance & Infection Control",
+    "year": 2023,
+    "volume": "12",
+    "issue": "1",
+    "pages": "102",
+    "online": "2023-09-16",
+    "pmid": "37717030",
+    "pmcid": "PMC10504725",
+    "selected": false,
+    "links": [],
+    "checked": {
+      "sources": [
+        "Crossref",
+        "Europe PMC"
+      ],
+      "date": "2026-11-12",
+      "warnings": []
+    }
+  },
+  {
+    "doi": "10.1136/bmjopen-2023-076296",
+    "type": "article",
+    "title": "Knowledge support for optimising antibiotic prescribing for common infections in general practices: evaluation of the effectiveness of periodic feedback, decision support during consultations and peer comparisons in a cluster randomised trial (BRIT2) - study protocol",
+    "authors": [
+      "Tjeerd van Staa",
+      "Anita Sharma",
+      "Victoria Palin",
+      "Ali Fahmi",
+      "Harriet Cant",
+      "Xiaomin Zhong",
+      "Francine Jury",
+      "Natalie Gold",
+      "William Welfare",
+      "Darren Ashcroft",
+      "Jung Yin Tsang",
+      "Rachel Ann Elliott",
+      "Christopher Sutton",
+      "Chris Armitage",
+      "Philip Couch",
+      "Georgina Moulton",
+      "Edward Tempest",
+      "Iain Edward Buchan"
+    ],
+    "journal": "BMJ Open",
+    "year": 2023,
+    "volume": "13",
+    "issue": "8",
+    "pages": "e076296",
+    "online": "2023-08-22",
+    "pmid": "37607793",
+    "pmcid": "PMC10445367",
+    "selected": false,
+    "links": [],
+    "checked": {
+      "sources": [
+        "Crossref",
+        "Europe PMC"
+      ],
+      "date": "2026-11-12",
+      "warnings": []
+    }
+  },
+  {
+    "doi": "10.1016/j.eclinm.2023.102064",
+    "type": "article",
+    "title": "Repeated antibiotic exposure and risk of hospitalisation and death following COVID-19 infection (OpenSAFELY): a matched case-control study",
+    "authors": [
+      "Ya-Ting Yang",
+      "David Wong",
+      "Darren M Ashcroft",
+      "Jon Massey",
+      "Brian MacKenna",
+      "Louis Fisher",
+      "Amir Mehrkar",
+      "Sebastian C J Bacon",
+      "the OpenSAFELY Collaborative",
+      "Kieran Hand",
+      "Xiaomin Zhong",
+      "Ali Fahmi",
+      "Ben Goldacre",
+      "Tjeerd van Staa",
+      "Victoria Palin"
+    ],
+    "journal": "eClinicalMedicine",
+    "year": 2023,
+    "volume": "61",
+    "issue": null,
+    "pages": "102064",
+    "online": "2023-07-05",
+    "pmid": "37528841",
+    "pmcid": "PMC10388579",
+    "selected": false,
+    "links": [],
+    "checked": {
+      "sources": [
+        "Crossref",
+        "Europe PMC"
+      ],
+      "date": "2026-11-12",
+      "warnings": []
+    }
+  },
+  {
+    "doi": "10.1016/j.lanepe.2023.100653",
+    "type": "article",
+    "title": "Impact of COVID-19 on broad-spectrum antibiotic prescribing for common infections in primary care in England: a time-series analyses using OpenSAFELY and effects of predictors including deprivation",
+    "authors": [
+      "Xiaomin Zhong",
+      "Alexander Pate",
+      "Ya-Ting Yang",
+      "Ali Fahmi",
+      "Darren M Ashcroft",
+      "Ben Goldacre",
+      "Brian MacKenna",
+      "Amir Mehrkar",
+      "Sebastian C J Bacon",
+      "Jon Massey",
+      "Louis Fisher",
+      "Peter Inglesby",
+      "the OpenSAFELY Collaborative",
+      "Kieran Hand",
+      "Tjeerd van Staa",
+      "Victoria Palin"
+    ],
+    "journal": "The Lancet Regional Health - Europe",
+    "year": 2023,
+    "volume": "30",
+    "issue": null,
+    "pages": "100653",
+    "online": "2023-05-16",
+    "pmid": "37363797",
+    "pmcid": "PMC10186397",
+    "selected": false,
+    "links": [],
+    "checked": {
+      "sources": [
+        "Crossref",
+        "Europe PMC"
+      ],
+      "date": "2026-11-12",
+      "warnings": []
+    }
+  },
+  {
+    "doi": "10.1016/j.jinf.2023.05.010",
+    "type": "article",
+    "title": "The impact of COVID-19 on antibiotic prescribing in primary care in England: Evaluation and risk prediction of appropriateness of type and repeat prescribing",
+    "authors": [
+      "Xiaomin Zhong",
+      "Alexander Pate",
+      "Ya-Ting Yang",
+      "Ali Fahmi",
+      "Darren M Ashcroft",
+      "Ben Goldacre",
+      "Brian MacKenna",
+      "Amir Mehrkar",
+      "Sebastian C J Bacon",
+      "Jon Massey",
+      "Louis Fisher",
+      "Peter Inglesby",
+      "the OpenSAFELY Collaborative",
+      "Kieran Hand",
+      "Tjeerd van Staa",
+      "Victoria Palin"
+    ],
+    "journal": "Journal of Infection",
+    "year": 2023,
+    "volume": "87",
+    "issue": "1",
+    "pages": "1-11",
+    "online": "2023-05-12",
+    "pmid": "37182748",
+    "pmcid": "PMC10176893",
+    "selected": false,
+    "links": [],
+    "checked": {
+      "sources": [
+        "Crossref",
+        "Europe PMC"
+      ],
+      "date": "2026-11-12",
+      "warnings": []
+    }
+  }
+]

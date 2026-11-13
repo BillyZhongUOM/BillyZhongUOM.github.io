@@ -1,0 +1,64 @@
+{
+  "site_url": "https://billyzhonguom.github.io",
+  "name": "Xiaomin Zhong",
+  "name_zh": "仲笑民",
+  "known_as": "Billy",
+  "job_title": "Health Data Epidemiologist",
+  "email": "xiaomin.zhong@ndph.ox.ac.uk",
+  "roles_html": [
+    "Health Data Epidemiologist, <a href=\"https://www.ndph.ox.ac.uk/team/xiaomin-zhong\">Oxford Population Health</a>, University of Oxford",
+    "Honorary Research Fellow, <a href=\"https://research.manchester.ac.uk/en/persons/xiaomin.zhong\">University of Manchester</a>"
+  ],
+  "lede": "I use linked health records to understand how disease, treatment and care pathways shape patient outcomes.",
+  "address_lines": [
+    "Richard Doll Building, Old Road Campus",
+    "Oxford OX3 7LF, United Kingdom"
+  ],
+  "hero_links": [
+    { "label": "Email", "url": "mailto:xiaomin.zhong@ndph.ox.ac.uk" },
+    { "label": "Google Scholar", "url": "https://scholar.google.com/citations?user=rSH7qsgAAAAJ" },
+    { "label": "ORCID", "url": "https://orcid.org/0000-0002-3448-6702" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/xiaomin-zhong-2a5aa2231/" }
+  ],
+  "profiles": [
+    { "label": "University of Oxford", "note": "Department profile", "url": "https://www.ndph.ox.ac.uk/team/xiaomin-zhong" },
+    { "label": "Google Scholar", "note": "Papers and citations", "url": "https://scholar.google.com/citations?user=rSH7qsgAAAAJ" },
+    { "label": "ORCID", "note": "0000-0002-3448-6702", "url": "https://orcid.org/0000-0002-3448-6702" },
+    { "label": "LinkedIn", "note": "Professional background", "url": "https://www.linkedin.com/in/xiaomin-zhong-2a5aa2231/" },
+    { "label": "ResearchGate", "note": "Research outputs", "url": "https://www.researchgate.net/profile/Xiaomin-Zhong-4" },
+    { "label": "University of Manchester", "note": "Honorary profile", "url": "https://research.manchester.ac.uk/en/persons/xiaomin.zhong" },
+    { "label": "X", "note": "@BillyZhong229", "url": "https://x.com/BillyZhong229" }
+  ],
+  "contact_note": "I am glad to hear from clinicians and researchers with questions that linked hospital, primary care or mortality records could help answer. Email is the best way to reach me.",
+  "metrics": {
+    "citations": 201,
+    "h_index": 8,
+    "i10_index": 8,
+    "source": "Google Scholar",
+    "source_url": "https://scholar.google.com/citations?user=rSH7qsgAAAAJ",
+    "date": "2026-11-12"
+  },
+  "same_as": [
+    "https://orcid.org/0000-0002-3448-6702",
+    "https://www.wikidata.org/wiki/Q140326314",
+    "https://scholar.google.com/citations?user=rSH7qsgAAAAJ",
+    "https://www.linkedin.com/in/xiaomin-zhong-2a5aa2231/",
+    "https://www.researchgate.net/profile/Xiaomin-Zhong-4",
+    "https://www.ndph.ox.ac.uk/team/xiaomin-zhong",
+    "https://research.manchester.ac.uk/en/persons/xiaomin.zhong",
+    "https://x.com/BillyZhong229"
+  ],
+  "knows_about": [
+    "Health data science",
+    "Epidemiology",
+    "Venous thromboembolism",
+    "Pulmonary embolism",
+    "Major bleeding",
+    "Antimicrobial resistance",
+    "Sepsis",
+    "Pneumothorax",
+    "Electronic health records",
+    "Hospital Episode Statistics",
+    "OpenSAFELY"
+  ]
+}
