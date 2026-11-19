@@ -1,14 +1,13 @@
-# Keeps the data that comes from outside this repository fresh.
+# Looks for new papers every day and lets a person add or dismiss one by DOI.
 #
-#   Citation metrics  Read from the public Google Scholar profile every day.
-#                     Rewritten when the numbers change, or once a week to
-#                     confirm them. If Google declines the request, nothing
-#                     changes and the next run tries again.
 #   New papers        Looked for on the ORCID record and in Europe PMC and
 #                     reported in an issue. Nothing is published automatically.
+#   Add or dismiss    Run this workflow by hand from the Actions tab and paste
+#                     a DOI into add_doi or ignore_doi.
 #
-# Run it by hand from the Actions tab to add or dismiss a paper by DOI.
-# Details: tools/refresh.py and the README ("Automatic refresh").
+# Citation metrics are NOT refreshed here: Google Scholar refuses GitHub's
+# servers (HTTP 403). They are refreshed weekly on Billy's own machine by
+# tools/publish_refresh.sh. Details: the README ("Automatic refresh").
 
 name: Refresh site data
 
@@ -58,8 +57,8 @@ jobs:
           python3 tools/refresh.py --ignore "$DOI" --reason "dismissed from the Actions tab"
           echo "Stop reporting $DOI as a new paper" >> "$RUNNER_TEMP/commit_message.txt"
 
-      - name: Refresh citation metrics and look for new papers
-        run: python3 tools/refresh.py --out "$RUNNER_TEMP"
+      - name: Look for new papers
+        run: python3 tools/refresh.py --skip-metrics --out "$RUNNER_TEMP"
 
       - name: Rebuild and publish if the content changed
         run: |

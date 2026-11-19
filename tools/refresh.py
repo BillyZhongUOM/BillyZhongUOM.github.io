@@ -9,16 +9,19 @@
 Citation metrics come from the public Google Scholar profile page, one request per
 run. Google's robots.txt allows profile pages. If Google declines the request or
 asks for a human check, nothing changes and the next run tries again: this script
-never tries to get round that.
+never tries to get round that. Google refuses GitHub's servers (HTTP 403, seen on
+19 November 2026), so this half runs on Billy's own machine, weekly, through
+tools/publish_refresh.sh.
 
 The numbers are rewritten when they change, or once the recorded date is a week
-old, so a daily schedule gives fresh numbers without a commit every day.
+old, so running more often than weekly does not mean a commit every time.
 
 New papers are looked for on the ORCID record and in Europe PMC. They are only
 reported, never published by this script: a person adds each one with
-tools/fetch_pub.py, which checks it against two sources.
+tools/fetch_pub.py, which checks it against two sources. This half runs every day
+on GitHub (.github/workflows/refresh.yml, with --skip-metrics).
 
-Standard library only. Run every day by .github/workflows/refresh.yml.
+Standard library only.
 """
 import argparse
 import datetime
@@ -253,6 +256,8 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--dry-run", action="store_true", help="fetch and report, write nothing")
     ap.add_argument("--out", help="directory for commit_message.txt and new_papers.md")
+    ap.add_argument("--skip-metrics", action="store_true", help="do not contact Google Scholar")
+    ap.add_argument("--skip-papers", action="store_true", help="do not look for new papers")
     ap.add_argument("--ignore", metavar="DOI", help="stop reporting this DOI as a new paper")
     ap.add_argument("--reason", default="", help="why the DOI is ignored")
     args = ap.parse_args()
@@ -261,19 +266,25 @@ def main():
         ignore(args.ignore, args.reason)
         return
 
-    metrics = refresh_metrics(args.dry_run)
-    shown = metrics["shown"]
-    print("Citation metrics: %s. %s" % (metrics["status"], metrics["detail"]))
-    label = "would show" if args.dry_run and metrics.get("message") else "on the site"
-    print("  %s: %d citations, h-index %d, i10-index %d, dated %s" % (
-        label, shown["citations"], shown["h_index"], shown["i10_index"], shown["date"]))
+    metrics = {}
+    if args.skip_metrics:
+        print("Citation metrics: not checked in this run.")
+    else:
+        metrics = refresh_metrics(args.dry_run)
+        shown = metrics["shown"]
+        print("Citation metrics: %s. %s" % (metrics["status"], metrics["detail"]))
+        label = "would show" if args.dry_run and metrics.get("message") else "on the site"
+        print("  %s: %d citations, h-index %d, i10-index %d, dated %s" % (
+            label, shown["citations"], shown["h_index"], shown["i10_index"], shown["date"]))
 
-    candidates, skipped, errors = new_papers()
+    candidates, skipped, errors = ([], [], []) if args.skip_papers else new_papers()
     for e in errors:
         print("New papers: could not read %s" % e)
     for doi, title in skipped:
         print("New papers: skipped a notice, not a paper: %s (%s)" % (title[:70], doi))
-    if candidates:
+    if args.skip_papers:
+        print("New papers: not checked in this run.")
+    elif candidates:
         print("New papers: %d to review" % len(candidates))
         for c in candidates:
             print("  - %s | %s | %s" % (c["doi"], c["year"], c["title"][:80]))

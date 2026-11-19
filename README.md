@@ -57,8 +57,8 @@ is out of order.
   author order, and appends it. Review the entry, set `"selected": true` if it
   should replace one of the five on the home page, then rebuild.
 - **News.** Add an item at the top of `content/news.json`.
-- **Citation metrics.** Automatic, see "Automatic refresh". To refresh by hand:
-  `python3 tools/refresh.py && python3 build.py`.
+- **Citation metrics.** Automatic, see "Automatic refresh". To refresh and
+  publish by hand: `bash tools/publish_refresh.sh`.
 - **Address.** `address_title`, `address_url` and `address_lines` in
   `content/profile.json` (Big Data Institute since November 2026).
 - **Bio or research areas.** Edit `content/about.html`.
@@ -76,32 +76,41 @@ is out of order.
 
 ## Automatic refresh
 
-`.github/workflows/refresh.yml` runs `tools/refresh.py` on GitHub every day at
-05:23 UTC and commits to `main` as `github-actions[bot]` when something changed.
-**Because the bot commits, run `git pull --rebase` before editing locally.**
+Two jobs keep outside data fresh. Both can commit to `main`, so
+**run `git pull --rebase` before editing locally.**
 
-- **Citation metrics.** One request to the public Google Scholar profile (its
-  `robots.txt` allows profile pages). `content/metrics.json` is rewritten when
-  the numbers change, or once the recorded date is a week old, so the date on the
-  page is never more than about a week behind. If Google declines the request or
-  asks for a human check, nothing changes and the next day's run tries again; the
-  script never tries to get round that. Numbers that look wrong (a collapse, a
-  jump, someone else's profile) are rejected.
-- **New papers.** DOIs attached to the ORCID iD, on the ORCID record or in
-  Europe PMC, that are not in `content/publications.json` (including each
-  entry's `versions`) or in `content/ignored_dois.json` are listed in an issue
-  called "New papers to review". Nothing is published automatically.
-- **Acting on that issue.** Actions tab, "Refresh site data", "Run workflow":
-  paste a DOI into `add_doi` to add the paper (checked against Crossref and
-  Europe PMC; the run stops without publishing if they disagree) or into
-  `ignore_doi` to dismiss it. When a preprint already listed is published,
-  add the article and then remove the preprint entry by hand, recording its DOI
-  under the article's `versions`.
+**Citation metrics, weekly, on Billy's own machine.** A scheduled task in the
+Claude desktop app (`homepage-citation-refresh`, Mondays) runs
+`bash tools/publish_refresh.sh`. The script pulls, makes one request to the public
+Google Scholar profile (its `robots.txt` allows profile pages), and if the
+numbers changed or the recorded date is a week old it rewrites
+`content/metrics.json`, rebuilds and pushes. It runs here because Google Scholar
+refuses GitHub's servers (HTTP 403 on both attempts, 19 November 2026). If Google
+declines the request or asks for a human check, nothing changes and the next run
+tries again; the script never tries to get round that. Numbers that look wrong
+(a collapse, a jump, someone else's profile) are rejected. The script stops
+without touching anything if the folder has uncommitted work. The task runs
+while the app is open, or at the next launch if it was closed. Run the script by
+hand at any time for an immediate refresh.
 
-The same script runs locally (`python3 tools/refresh.py --dry-run` to look
-without writing). `python3 tools/test_refresh.py` runs its offline tests.
-GitHub pauses scheduled workflows in a repository with no commits for 60 days
-and sends an email; re-enable it from the Actions tab if that ever happens.
+**New papers, daily, on GitHub.** `.github/workflows/refresh.yml` runs
+`tools/refresh.py --skip-metrics` every day at 05:23 UTC. DOIs attached to the
+ORCID iD, on the ORCID record or in Europe PMC, that are not in
+`content/publications.json` (including each entry's `versions`) or in
+`content/ignored_dois.json` are listed in an issue called "New papers to
+review". Nothing is published automatically.
+
+**Acting on that issue.** Actions tab, "Refresh site data", "Run workflow":
+paste a DOI into `add_doi` to add the paper (checked against Crossref and
+Europe PMC; the run stops without publishing if they disagree) or into
+`ignore_doi` to dismiss it. The workflow then commits as `github-actions[bot]`.
+When a preprint already listed is published, add the article and then remove the
+preprint entry by hand, recording its DOI under the article's `versions`.
+
+`python3 tools/refresh.py --dry-run` looks without writing, and
+`python3 tools/test_refresh.py` runs the offline tests. GitHub pauses scheduled
+workflows in a repository with no commits for 60 days and sends an email;
+re-enable it from the Actions tab if that ever happens.
 
 ## Preview
 
@@ -152,7 +161,7 @@ git pull --rebase
 git add -A && git commit -m "..." && git push
 ```
 
-Pages rebuilds in 1 to 3 minutes on push to `main`. Pull first: the daily
+Pages rebuilds in 1 to 3 minutes on push to `main`. Pull first: the automatic
 refresh also commits to `main`.
 
 ## Content rules
