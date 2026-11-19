@@ -70,7 +70,11 @@ def fold(s):
 
 def fetch_scholar(profile_url, expected_name):
     url = profile_url + ("&" if "?" in profile_url else "?") + "hl=en"
-    req = urllib.request.Request(url, headers={"User-Agent": BROWSER_UA, "Accept-Language": "en-GB,en;q=0.9"})
+    req = urllib.request.Request(url, headers={
+        "User-Agent": BROWSER_UA,
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-GB,en;q=0.9",
+    })
     try:
         with urllib.request.urlopen(req, timeout=30) as r:
             final_url = r.geturl()
