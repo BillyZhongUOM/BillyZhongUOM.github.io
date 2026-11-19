@@ -95,7 +95,7 @@ ARTICLES = [p for p in PUBS if p["type"] == "article"]
 PREPRINTS = [p for p in PUBS if p["type"] == "preprint"]
 FIRST_AUTHOR = [p for p in ARTICLES if me_index(p) == 0]
 SELECTED = [p for p in PUBS if p.get("selected")]
-METRICS = PROFILE["metrics"]
+METRICS = load("metrics.json")
 METRICS_DATE = datetime.date.fromisoformat(METRICS["date"])
 
 
@@ -320,7 +320,7 @@ def build_home():
     </div>
     <figure class="portrait">
       <img src="{asset('assets/portrait.jpg')}" width="717" height="720" alt="Portrait of Dr Xiaomin (Billy) Zhong" fetchpriority="high">
-      <figcaption><a href="https://www.ndph.ox.ac.uk/team/xiaomin-zhong">Oxford Population Health</a><br>{address}</figcaption>
+      <figcaption><a href="{esc(PROFILE['address_url'])}">{esc(PROFILE['address_title'])}</a><br>{address}</figcaption>
     </figure>
   </section>
 

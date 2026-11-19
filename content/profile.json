@@ -10,9 +10,11 @@
     "Honorary Research Fellow, <a href=\"https://research.manchester.ac.uk/en/persons/xiaomin.zhong\">University of Manchester</a>"
   ],
   "lede": "I use linked health records to understand how disease, treatment and care pathways shape patient outcomes.",
+  "address_title": "Big Data Institute",
+  "address_url": "https://www.bdi.ox.ac.uk/",
   "address_lines": [
-    "Richard Doll Building, Old Road Campus",
-    "Oxford OX3 7LF, United Kingdom"
+    "Old Road Campus, Oxford OX3 7LF",
+    "United Kingdom"
   ],
   "hero_links": [
     { "label": "Email", "url": "mailto:xiaomin.zhong@ndph.ox.ac.uk" },
@@ -30,14 +32,6 @@
     { "label": "X", "note": "@BillyZhong229", "url": "https://x.com/BillyZhong229" }
   ],
   "contact_note": "I am glad to hear from clinicians and researchers with questions that linked hospital, primary care or mortality records could help answer. Email is the best way to reach me.",
-  "metrics": {
-    "citations": 201,
-    "h_index": 8,
-    "i10_index": 8,
-    "source": "Google Scholar",
-    "source_url": "https://scholar.google.com/citations?user=rSH7qsgAAAAJ",
-    "date": "2026-11-12"
-  },
   "same_as": [
     "https://orcid.org/0000-0002-3448-6702",
     "https://www.wikidata.org/wiki/Q140326314",

@@ -36,7 +36,9 @@ python3 build.py
 
 | File | Holds |
 |---|---|
-| `content/profile.json` | Name, roles, lede, profile links, citation metrics snapshot, `sameAs`, site URL |
+| `content/profile.json` | Name, roles, lede, address, profile links, `sameAs`, site URL |
+| `content/metrics.json` | Citation metrics from Google Scholar. Written by `tools/refresh.py`, not by hand |
+| `content/ignored_dois.json` | DOIs the refresh should not report as new papers, each with a reason |
 | `content/about.html` | The bio and research areas on the home page (HTML fragment) |
 | `content/publications.json` | One verified entry per paper |
 | `content/news.json` | News items, newest first, dated `YYYY-MM` |
@@ -55,8 +57,10 @@ is out of order.
   author order, and appends it. Review the entry, set `"selected": true` if it
   should replace one of the five on the home page, then rebuild.
 - **News.** Add an item at the top of `content/news.json`.
-- **Citation metrics.** Update the `metrics` block in `content/profile.json`
-  with the numbers and the date read from Google Scholar.
+- **Citation metrics.** Automatic, see "Automatic refresh". To refresh by hand:
+  `python3 tools/refresh.py && python3 build.py`.
+- **Address.** `address_title`, `address_url` and `address_lines` in
+  `content/profile.json` (Big Data Institute since November 2026).
 - **Bio or research areas.** Edit `content/about.html`.
 - **Photo.** Replace `assets/portrait.jpg` (square, about 720 px), then run
   `python3 assets/make_og.py` to refresh the share card.
@@ -69,6 +73,35 @@ is out of order.
 - **Custom domain.** Not in use. See "Custom domain" below before changing
   `site_url`: the build writes the `CNAME` file itself once `site_url` names a
   domain of our own, and pushing that file switches the live address.
+
+## Automatic refresh
+
+`.github/workflows/refresh.yml` runs `tools/refresh.py` on GitHub every day at
+05:23 UTC and commits to `main` as `github-actions[bot]` when something changed.
+**Because the bot commits, run `git pull --rebase` before editing locally.**
+
+- **Citation metrics.** One request to the public Google Scholar profile (its
+  `robots.txt` allows profile pages). `content/metrics.json` is rewritten when
+  the numbers change, or once the recorded date is a week old, so the date on the
+  page is never more than about a week behind. If Google declines the request or
+  asks for a human check, nothing changes and the next day's run tries again; the
+  script never tries to get round that. Numbers that look wrong (a collapse, a
+  jump, someone else's profile) are rejected.
+- **New papers.** DOIs attached to the ORCID iD, on the ORCID record or in
+  Europe PMC, that are not in `content/publications.json` (including each
+  entry's `versions`) or in `content/ignored_dois.json` are listed in an issue
+  called "New papers to review". Nothing is published automatically.
+- **Acting on that issue.** Actions tab, "Refresh site data", "Run workflow":
+  paste a DOI into `add_doi` to add the paper (checked against Crossref and
+  Europe PMC; the run stops without publishing if they disagree) or into
+  `ignore_doi` to dismiss it. When a preprint already listed is published,
+  add the article and then remove the preprint entry by hand, recording its DOI
+  under the article's `versions`.
+
+The same script runs locally (`python3 tools/refresh.py --dry-run` to look
+without writing). `python3 tools/test_refresh.py` runs its offline tests.
+GitHub pauses scheduled workflows in a repository with no commits for 60 days
+and sends an email; re-enable it from the Actions tab if that ever happens.
 
 ## Preview
 
@@ -115,10 +148,12 @@ DNS values and verification steps are from GitHub's documentation, read on
 ## Deploy
 
 ```bash
+git pull --rebase
 git add -A && git commit -m "..." && git push
 ```
 
-Pages rebuilds in 1 to 3 minutes on push to `main`.
+Pages rebuilds in 1 to 3 minutes on push to `main`. Pull first: the daily
+refresh also commits to `main`.
 
 ## Content rules
 

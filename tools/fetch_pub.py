@@ -4,6 +4,7 @@ records, and print (or append) entries for content/publications.json.
 
     python3 tools/fetch_pub.py 10.1016/j.lanepe.2026.101632
     python3 tools/fetch_pub.py --append 10.xxxx/yyyy 10.zzzz/wwww
+    python3 tools/fetch_pub.py --append --strict 10.xxxx/yyyy   # unattended: stop on any warning
 
 Why two sources: author profiles in every open database are unreliable for a
 common name, so each paper is identified by DOI and its metadata is accepted
@@ -187,6 +188,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("dois", nargs="+")
     ap.add_argument("--append", action="store_true", help="append new entries to content/publications.json")
+    ap.add_argument("--strict", action="store_true", help="write nothing and exit 1 if any entry has a warning")
     args = ap.parse_args()
 
     existing = json.loads(PUBS.read_text(encoding="utf-8")) if PUBS.exists() else []
@@ -197,13 +199,21 @@ def main():
         if doi.lower() in known:
             print("already listed, skipped:", doi, file=sys.stderr)
             continue
-        entry = fetch(doi)
+        try:
+            entry = fetch(doi)
+        except RuntimeError as e:
+            sys.exit("Stopped: could not look up %s (%s). Nothing was written." % (doi, e))
         out.append(entry)
         tag = "CHECK" if entry["checked"]["warnings"] else "ok"
         print("[%s] %s | %s (%s)" % (tag, doi, entry["title"][:70], entry["year"]), file=sys.stderr)
         for w in entry["checked"]["warnings"]:
             print("      warning:", w, file=sys.stderr)
         time.sleep(0.2)
+
+    if args.strict and any(e["checked"]["warnings"] for e in out):
+        sys.exit("Stopped: at least one entry has warnings, so nothing was written. Review it by hand.")
+    if args.strict and not out:
+        sys.exit("Stopped: nothing new to add (already listed, or no DOI given).")
 
     if args.append:
         merged = existing + out

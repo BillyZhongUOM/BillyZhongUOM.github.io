@@ -1,0 +1,94 @@
+# Keeps the data that comes from outside this repository fresh.
+#
+#   Citation metrics  Read from the public Google Scholar profile every day.
+#                     Rewritten when the numbers change, or once a week to
+#                     confirm them. If Google declines the request, nothing
+#                     changes and the next run tries again.
+#   New papers        Looked for on the ORCID record and in Europe PMC and
+#                     reported in an issue. Nothing is published automatically.
+#
+# Run it by hand from the Actions tab to add or dismiss a paper by DOI.
+# Details: tools/refresh.py and the README ("Automatic refresh").
+
+name: Refresh site data
+
+on:
+  schedule:
+    - cron: "23 5 * * *" # every day at 05:23 UTC
+  workflow_dispatch:
+    inputs:
+      add_doi:
+        description: "DOI of a paper to add to the site (checked against two sources first)"
+        required: false
+        default: ""
+      ignore_doi:
+        description: "DOI to stop reporting (earlier version, correction notice, not yours)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: refresh-site-data
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out the site
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Add a paper by DOI
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.add_doi != '' }}
+        env:
+          DOI: ${{ inputs.add_doi }}
+        run: |
+          python3 tools/fetch_pub.py --append --strict "$DOI"
+          echo "Add paper $DOI" >> "$RUNNER_TEMP/commit_message.txt"
+
+      - name: Dismiss a DOI
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.ignore_doi != '' }}
+        env:
+          DOI: ${{ inputs.ignore_doi }}
+        run: |
+          python3 tools/refresh.py --ignore "$DOI" --reason "dismissed from the Actions tab"
+          echo "Stop reporting $DOI as a new paper" >> "$RUNNER_TEMP/commit_message.txt"
+
+      - name: Refresh citation metrics and look for new papers
+        run: python3 tools/refresh.py --out "$RUNNER_TEMP"
+
+      - name: Rebuild and publish if the content changed
+        run: |
+          if [ -z "$(git status --porcelain content/)" ]; then
+            echo "Content unchanged: nothing to publish."
+            exit 0
+          fi
+          python3 build.py
+          [ -s "$RUNNER_TEMP/commit_message.txt" ] || echo "Refresh site data" > "$RUNNER_TEMP/commit_message.txt"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -F "$RUNNER_TEMP/commit_message.txt"
+          git push
+
+      - name: Report new papers in an issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          number=$(gh issue list --state open --limit 100 --json number,title \
+            --jq '[.[] | select(.title == "New papers to review")][0].number // empty')
+          if [ -s "$RUNNER_TEMP/new_papers.md" ]; then
+            if [ -n "$number" ]; then
+              gh issue edit "$number" --body-file "$RUNNER_TEMP/new_papers.md"
+            else
+              gh issue create --title "New papers to review" --body-file "$RUNNER_TEMP/new_papers.md"
+            fi
+          elif [ -n "$number" ]; then
+            gh issue close "$number" --comment "Nothing is waiting any more: every paper listed here has been added or dismissed."
+          else
+            echo "No new papers to report."
+          fi
